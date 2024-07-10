@@ -12,6 +12,31 @@ The followings are the outline of this document:
 ## Introduction
 In the following document, the Wiki stands for the Wiki page on the GitHub website, and the doc stands for the markdown files under `docs/wiki`. Remember the doc and the Wiki are NOT always synchronized, you will have to use the action to copy either from doc to Wiki or from Wiki to doc. 
 
+```mermaid
+sequenceDiagram
+    GAMER public version->>doc: Fork
+    
+    rect rgb(200,200,200)
+    Note over doc,Wiki,local: 1. Through gollum (recommended)
+    doc->>Wiki: Copy doc to Wiki
+    Wiki->>local: Clone
+    Note over local: Edit on gollum
+    local->>Wiki: Push
+    Wiki->>doc: Copy Wiki to dock
+    end
+    
+    rect rgb(200,200,200)
+    Note over doc,Wiki: 2. From GitHub website
+    doc->>Wiki: Copy doc to Wiki
+    Note over Wiki: Edit on Wiki.
+    Wiki->>doc: Copy Wiki to dock
+    end
+    
+
+
+    doc->>GAMER public version: Pull request
+```
+
 ## Setup
 **_This setup only needs to be done once (the first time) !!!_**
 
