@@ -14,10 +14,16 @@ In the following document, the Wiki stands for the Wiki page on the GitHub websi
 
 ```mermaid
 sequenceDiagram
-    GAMER public version->>doc: Fork
+    participant GAMER public version
+    participant doc
+    participant Wiki
+    participant local
     
-    rect rgb(200,200,200)
-    Note over doc,Wiki,local: 1. Through gollum (recommended)
+    GAMER public version->>doc: Fork
+    rect rgb(240,255,240)
+    rect rgb(200,250,200)
+    Note over doc,local: 1. Through gollum (recommended)
+    end
     doc->>Wiki: Copy doc to Wiki
     Wiki->>local: Clone
     Note over local: Edit on gollum
@@ -25,16 +31,28 @@ sequenceDiagram
     Wiki->>doc: Copy Wiki to dock
     end
     
-    rect rgb(200,200,200)
+    rect rgb(255,250,240)
+    rect rgb(250,235,215)
     Note over doc,Wiki: 2. From GitHub website
+    end
     doc->>Wiki: Copy doc to Wiki
     Note over Wiki: Edit on Wiki.
     Wiki->>doc: Copy Wiki to dock
     end
     
-
-
+    rect rgb(240,255,255)
+    rect rgb(200,255,255)
+    Note over doc,local: 3. On the local terminal
+    end
+    doc->>local: Clone
+    Note over local: Edit the code on the local terminal.
+    local->>doc: Push
+    doc->>Wiki: Copy doc to Wiki
+    Note over Wiki: Preview
+    end
+    
     doc->>GAMER public version: Pull request
+    
 ```
 
 ## Setup
