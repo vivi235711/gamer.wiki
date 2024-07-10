@@ -36,7 +36,7 @@ sequenceDiagram
     Note over doc,Wiki: 2. From GitHub website
     end
     doc->>Wiki: Copy doc to Wiki
-    Note over Wiki: Edit on Wiki.
+    Note over Wiki: Edit on Wiki
     Wiki->>doc: Copy Wiki to dock
     end
     
@@ -45,7 +45,7 @@ sequenceDiagram
     Note over doc,local: 3. On the local terminal
     end
     doc->>local: Clone
-    Note over local: Edit the code on the local terminal.
+    Note over local: Edit the code on the local terminal
     local->>doc: Push
     doc->>Wiki: Copy doc to Wiki
     Note over Wiki: Preview
