@@ -12,6 +12,8 @@ The followings are the outline of this document:
 ## Introduction
 In the following document, the Wiki stands for the Wiki page on the GitHub website, and the doc stands for the markdown files under `docs/wiki`. Remember the doc and the Wiki are NOT always synchronized, you will have to use the action to copy either from doc to Wiki or from Wiki to doc. 
 
+Here is the squence diagram of wiki contribition. You can select any one of these three method to edit wiki. See [Edit Wiki](#Edit-Wiki).
+
 ```mermaid
 sequenceDiagram
     participant GAMER public version
@@ -28,7 +30,7 @@ sequenceDiagram
     Wiki->>local: Clone
     Note over local: Edit on gollum
     local->>Wiki: Push
-    Wiki->>doc: Copy Wiki to dock
+    Wiki->>doc: Copy Wiki to doc
     end
     
     rect rgb(255,250,240)
@@ -37,7 +39,7 @@ sequenceDiagram
     end
     doc->>Wiki: Copy doc to Wiki
     Note over Wiki: Edit on Wiki
-    Wiki->>doc: Copy Wiki to dock
+    Wiki->>doc: Copy Wiki to doc
     end
     
     rect rgb(240,255,255)
@@ -52,7 +54,6 @@ sequenceDiagram
     end
     
     doc->>GAMER public version: Pull request
-    
 ```
 
 ## Setup
@@ -66,7 +67,7 @@ sequenceDiagram
 
    [[images/CreateWiki.png]]
 
-1. **Create a token for the action bot**
+1. **Create a token for the action**
    * Go to `Setting` of your account > `Developer setting` > `Personal access tokens` > `Generate new token`
       - NOTE: We use the `Tokens(classic)` in this example.
    * Please check the `repo` and the `workflow` options.
@@ -112,7 +113,7 @@ We provide three examples of editing the wiki pages: through `gollum` (recommend
      [[images/WikiGitLocation.png]]
 
    - Edit by `gollum`. 
-     * `gollum /path/to/wiki`
+     * `gollum --lenient-tag-lookup /path/to/wiki`
      * Open `http://localhost:4567` in your browser.
    - Push your changes to the forked Wiki git
    - **Copy wiki to doc**
