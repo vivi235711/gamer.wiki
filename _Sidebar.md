@@ -11,6 +11,7 @@
 * [[ Runtime Parameters | Runtime-Parameters ]]
 * [[ MPI and OpenMP | MPI-and-OpenMP ]]
 * [[ GPU | GPU ]]
+* [[ Initial Conditions | Initial-Conditions ]]
 * [[ Physics Modules | Physics-Modules ]]
 * [[ Outputs | Outputs ]]
 * [[ Simulation Logs | Simulation-Logs ]]
@@ -32,3 +33,4 @@
    * [[ ELBDM Spectral Interpolation | ELBDM-Spectral-Interpolation ]]
    * [[ Style Guide | Style-Guide ]]
    * [[ How to Contribute | How-to-Contribute ]]
+   * [[ Developing with VS Code | Developing-with-VS-Code ]]
