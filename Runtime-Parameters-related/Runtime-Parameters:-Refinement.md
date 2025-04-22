@@ -43,6 +43,7 @@ Parameters described on this page:
 [OPT__FLAG_LOHNER_ENTR](#OPT__FLAG_LOHNER_ENTR), &nbsp;
 [OPT__FLAG_LOHNER_CRAY](#OPT__FLAG_LOHNER_CRAY), &nbsp;
 [OPT__FLAG_LOHNER_FORM](#OPT__FLAG_LOHNER_FORM), &nbsp;
+[OPT__FLAG_ENGY_DENSITY](#OPT__FLAG_ENGY_DENSITY), &nbsp;
 [OPT__FLAG_USER](#OPT__FLAG_USER), &nbsp;
 [OPT__FLAG_USER_NUM](#OPT__FLAG_USER_NUM), &nbsp;
 [OPT__FLAG_REGION](#OPT__FLAG_REGION), &nbsp;
@@ -342,6 +343,19 @@ for cells with gas density lower than this threshold.
       *Caution: currently all `OPT__FLAG_LOHNER_*` options share the same
 input file `Input__Flag_Lohner`.*
     * **Restriction:**
+
+<a name="OPT__FLAG_ENGY_DENSITY"></a>
+* #### `OPT__FLAG_ENGY_DENSITY` &ensp; (0=off, 1=on) &ensp; [0]
+    * **Description:**
+Refinement criterion: energy density.
+Specify the refinement thresholds on different levels in the input
+file `Input__Flag_EngyDensity` with the
+[[specific format | Runtime-Parameters:-Input__Flag_*]].
+Additional column `Soften` is added to the denominator when evaluating energy density
+to prevent flagging in the extremely low density region.
+An example file can be found at `example/input/Input__Flag_EngyDensity`.
+    * **Restriction:**
+Must compile with [[--model=ELBDM | Installation:-Option-List#--model]].
 
 <a name="OPT__FLAG_USER"></a>
 * #### `OPT__FLAG_USER` &ensp; (0=off, 1=on) &ensp; [0]
