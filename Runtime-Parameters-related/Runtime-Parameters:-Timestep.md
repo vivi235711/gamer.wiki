@@ -165,7 +165,7 @@ The default value is set to 0.4, or 0.2 if [[--gravity | Installation:-Option-Li
 `DT__HYBRID_CFL` > 0.49 is unstable.
     * **Restriction:**
 Only applicable when adopting the compilation option
-[[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
+[[--model=ELBDM | Installation:-Option-List#--model]] and [[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
 
 <a name="DT__HYBRID_CFL_INIT"></a>
 * #### `DT__HYBRID_CFL_INIT` &ensp; (&#8805;0.0; <0.0 &#8594; set to default) &ensp; [[DT__HYBRID_CFL](#DT__HYBRID_CFL)]
@@ -175,7 +175,7 @@ useful when the first step requires a much smaller timestep.
 `DT__HYBRID_CFL_INIT` > 0.49 is unstable.
     * **Restriction:**
 Only applicable when adopting the compilation option
-[[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
+[[--model=ELBDM | Installation:-Option-List#--model]] and [[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
 Useless for restart.
 
 <a name="DT__HYBRID_VELOCITY"></a>
@@ -186,7 +186,7 @@ The default value is 1.
 `DT__HYBRID_VELOCITY` > 3.5 is unstable.
     * **Restriction:**
 Only applicable when adopting the compilation option
-[[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
+[[--model=ELBDM | Installation:-Option-List#--model]] and [[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
 
 <a name="DT__HYBRID_VELOCITY_INIT"></a>
 * #### `DT__HYBRID_VELOCITY_INIT` &ensp; (&#8805;0.0; <0.0 &#8594; set to default) &ensp; [[DT__HYBRID_VELOCITY](#DT__HYBRID_VELOCITY)]
@@ -196,7 +196,7 @@ useful when the first step requires a much smaller timestep.
 `DT__HYBRID_VELOCITY_INIT` > 3.5 is unstable.
     * **Restriction:**
 Only applicable when adopting the compilation option
-[[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
+[[--model=ELBDM | Installation:-Option-List#--model]] and [[--elbdm_scheme=HYBRID | Installation:-Option-List#--elbdm_scheme]].
 Useless for restart.
 
 <a name="OPT__DT_USER"></a>
