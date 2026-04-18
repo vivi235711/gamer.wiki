@@ -27,7 +27,6 @@
    * [[Equation of State | Equation-of-State]]
    * [[Gravity | Gravity]]
    * [[Particles | Particles]]
-   * [[Source Terms | Source-Terms]]
    * [[Chemistry and Radiation | Chemistry-and-Radiation]]
    * [[Star Formation | Star-Formation]]
    * [[Feedback | Feedback]]
@@ -51,3 +50,5 @@
 * [[ELBDM Spectral Interpolation | ELBDM-Spectral-Interpolation]]
 * [[Style Guide | Style-Guide]]
 * [[How to Contribute | How-to-Contribute]]
+* [[How to Release Code | How-to-Release-Code]]
+* [[Developing with VS Code | Developing-with-VS-Code]]
